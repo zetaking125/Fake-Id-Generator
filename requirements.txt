@@ -1,0 +1,4 @@
+Faker
+Tkinter
+Colorama
+threading
